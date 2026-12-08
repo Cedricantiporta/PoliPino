@@ -391,8 +391,8 @@ input:focus-visible { outline: 1px solid var(--text); outline-offset: 0; }
 .overlay__btn { justify-self: center; margin-top: 8px; text-shadow: none; }
 
 /* card title gets the same grow-underline as links on hover */
-.card > .card__title { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s; justify-self: start; margin: 0 20px; padding: 0; width: fit-content; }
-.card:hover > .card__title { background-size: 100% 1px; }
+.card > .card__title { text-decoration: underline 1px transparent; text-underline-offset: 4px; transition: text-decoration-color .3s; }
+.card:hover > .card__title { text-decoration-color: currentColor; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
@@ -417,3 +417,5 @@ input:focus-visible { outline: 1px solid var(--text); outline-offset: 0; }
   .popup__media { display: none; }
   .popup__body { padding: 44px 24px 28px; }
 }
+/* cart lines + "others also chose" thumbs: same studio backdrop for cut-out product shots */
+.cart-line img[src*="/img/p/"], .mini-cards img[src*="/img/p/"] { background: radial-gradient(ellipse 90% 70% at 50% 28%, #faf4ea 0%, #f0e5d4 55%, #e4d4bc 100%); object-fit: contain; padding: 8%; }

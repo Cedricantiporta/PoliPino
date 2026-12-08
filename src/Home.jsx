@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { img, products, favourites, collections, values, posts, fmt, instagram } from './data.js'
 import { Icon, icons, Btn, Mark } from './Layout.jsx'
 
-// Cut-out tee shots (/img/p/<id>-n) sit on a warm studio backdrop.
-export const isStudio = (src) => /\/p\/\d+-\d/.test(src)
+// Cut-out Idosell product shots (tees /img/p/<id>-n, delicacies /img/p/<id>) sit on a warm studio backdrop.
+export const isStudio = (src) => /\/p\/\d+/.test(src)
 
 export function ProductCard({ p }) {
   return (
