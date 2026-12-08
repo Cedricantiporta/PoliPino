@@ -54,7 +54,7 @@ export function Product({ p, addToCart }) {
             </div>
             <Btn className="btn--accent btn--full" onClick={() => addToCart(p, qty, (variant?.name ?? '') + (p.sizes ? ' / ' + size : ''), images[0])}>Add to cart</Btn>
           </div>
-          <p className="tiny center">Pay later with BLIK or PayPo — 3 ×  {fmt(Math.round(p.price / 3))}</p>
+          <p className="tiny center">Pay later with BLIK or PayPo: 3 ×  {fmt(Math.round(p.price / 3))}</p>
 
           <div className="features">
             {p.features.map((f, i) => <div key={f}><span className="value-icon">{['☀', '❦', '◎'][i]}</span><p>{f}</p></div>)}
@@ -87,7 +87,7 @@ export function Product({ p, addToCart }) {
       <section className="section center bg-soft">
         <p className="subheading">{p.vendor}</p>
         <h2 className="h2"><em>Made by OFWs,</em> for OFWs.</h2>
-        <p className="narrow">Every design starts with a story from our community abroad — and ends with something you can carry home.</p>
+        <p className="narrow">Every design starts with a story from our community abroad and ends with something you can carry home.</p>
         <div className="multi">
           {[['Designed abroad', 'By Filipinos living in Poland and beyond.', 'flatlay-travel'], ['Natural materials', 'Cotton canvas, fleece and leather that age well.', 'canvas-detail'], ['Made to travel', 'Tested on real flights home, not catalogue trips.', 'airport']].map(([t, d, im]) => (
             <div key={t}><img src={img(im)} alt="" loading="lazy" /><p className="h3">{t}</p><p>{d}</p></div>
@@ -99,7 +99,7 @@ export function Product({ p, addToCart }) {
         <div>
           <p className="subheading">FAQ</p>
           <h2 className="h2">Questions? <em>We have answers.</em></h2>
-          <p>Shipping home, sizing, returns — quick answers to what our community asks most.</p>
+          <p>Shipping home, sizing, returns: quick answers to what our community asks most.</p>
           <Btn href="#/" className="btn--outline">View all</Btn>
         </div>
         <div>{faq.map(([q, a]) => <details key={q} className="accordion"><summary>{q}</summary><p>{a}</p></details>)}</div>

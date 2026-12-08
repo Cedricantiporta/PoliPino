@@ -68,7 +68,7 @@ export function Home() {
         <div className="split__media zoom"><img src={img('flatlay-accessories')} alt="" /></div>
         <div className="split__text">
           <h2 className="h2"><em>Made by OFWs,</em> for OFWs.</h2>
-          <p>Every piece is designed by Filipinos living and working abroad — for the long flights, the first winters and the trips back home.</p>
+          <p>Every piece is designed by Filipinos living and working abroad, for the long flights, the first winters and the trips back home.</p>
           <Btn href="#/pages/about-us" className="btn--outline-light">Our story</Btn>
         </div>
       </section>
@@ -80,7 +80,7 @@ export function Home() {
         <div>
           <h2 className="h1">Wherever you land, <em>carry home with you</em></h2>
           <p>We started Poli Pino for the millions of Filipinos who left home to build a better one. Our pieces are made for that journey.</p>
-          <a href="#/pages/about-us" className="link-light">Read our story →</a>
+          <Btn href="#/pages/about-us" className="btn--outline-light overlay__btn">Read our story</Btn>
         </div>
       </section>
 
@@ -95,7 +95,7 @@ export function Home() {
         <div className="split__text split__text--brown">
           <p className="subheading">Pinoy x Polska</p>
           <h2 className="h2">Two homes, <em>one table.</em></h2>
-          <p>Bayong from Philippine weavers, hand-painted pottery and wycinanki embroidery from Polish makers — gifts that carry both cultures.</p>
+          <p>Bayong from Philippine weavers, hand-painted pottery and wycinanki embroidery from Polish makers. Gifts that carry both cultures.</p>
           <Btn href="#/" className="btn--cream">Shop Home + Gifts</Btn>
         </div>
       </section>

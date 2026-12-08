@@ -6,7 +6,7 @@ export const tagline = 'Filipino roots, Polish home.'
 
 export const announcements = [
   'Free shipping across Poland on orders over 200 zł',
-  'Now shipping to the Philippines — send a piece of home',
+  'Now shipping to the Philippines. Send a piece of home',
 ]
 
 export const nav = [
@@ -87,7 +87,7 @@ const copy = {
       'A tee for everyone who packed their life into one suitcase and built something new. Heavyweight cotton, soft-washed for a lived-in feel from day one.',
       'Wear it on the flight home, at the Sunday salu-salo, or anywhere you carry the Philippines with you.',
     ],
-    bullets: ['240 gsm organic cotton', 'Relaxed, slightly boxy fit — size down for a closer fit', 'Water-based print, made to last wash after wash'],
+    bullets: ['240 gsm organic cotton', 'Relaxed, slightly boxy fit. Size down for a closer fit', 'Water-based print, made to last wash after wash'],
   },
   hoodie: {
     features: ['400 gsm fleece', 'Oversized fit', 'Printed in Poland'],
@@ -95,7 +95,7 @@ const copy = {
       'Built for your first winter abroad. Heavy brushed fleece, a deep hood and a sun logo stitched at the chest.',
       'Warm enough for a Warsaw January, soft enough for the long flight home.',
     ],
-    bullets: ['80% organic cotton, 20% recycled polyester', 'Oversized fit — take your usual size', 'Embroidered sun logo'],
+    bullets: ['80% organic cotton, 20% recycled polyester', 'Oversized fit, take your usual size', 'Embroidered sun logo'],
   },
   travel: {
     features: ['Natural canvas', 'Built for travel', 'Designed by OFWs'],
@@ -108,10 +108,10 @@ const copy = {
   heritage: {
     features: ['Handmade', 'Small makers', 'Filipino + Polish craft'],
     description: [
-      'Two homes, one table. We work with small makers in the Philippines and Poland — weavers, potters and embroiderers — to bring both cultures into the homes of Filipinos abroad.',
+      'Two homes, one table. We work with small makers in the Philippines and Poland (weavers, potters and embroiderers) to bring both cultures into the homes of Filipinos abroad.',
       'Every piece is made by hand, so small variations in colour and shape are part of its story.',
     ],
-    bullets: ['Handmade — no two are exactly alike', 'Gift-wrapped on request', 'Ships from Poland'],
+    bullets: ['Handmade, no two are exactly alike', 'Gift-wrapped on request', 'Ships from Poland'],
   },
 }
 
@@ -235,11 +235,11 @@ export const footerCols = [
 ]
 
 export const faq = [
-  ['Do you ship to the Philippines?', 'Yes — we ship from Poland to anywhere in the Philippines in 7–14 days.'],
-  ['How do the tees fit?', 'Relaxed and slightly boxy. Size down if you prefer a closer fit — see the size guide.'],
+  ['Do you ship to the Philippines?', 'Yes, we ship from Poland to anywhere in the Philippines in 7–14 days.'],
+  ['How do the tees fit?', 'Relaxed and slightly boxy. Size down if you prefer a closer fit. See the size guide.'],
   ['Can I return an item?', 'You have 30 days to return unworn items for a full refund.'],
   ['Are the products really made by OFWs?', 'Every design comes from our community of Filipinos working abroad.'],
-  ['Do you do bulk or community orders?', 'Yes — message us for group orders for associations and events.'],
+  ['Do you do bulk or community orders?', 'Yes, message us for group orders for associations and events.'],
 ]
 
 export const instagram = { handle: 'polipinopinas', posts: ['DgOD38eEU37', 'DglGVgroOMb', 'DgLgsLsEbhZ', 'DgSHEtTEUi9', 'DgIu30Sx9qO', 'DgLKkdekeFz'] }

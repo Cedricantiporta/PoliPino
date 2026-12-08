@@ -49,7 +49,7 @@ em { font-style: italic; }
 .logo span { position: relative; top: .3em; } /* Blore caps sit high in the line box; drop them to the mark centre */
 .mark { display: inline-block; width: 40px; height: 40px; background: currentColor; -webkit-mask: url(/img/logo-mark.png) center / contain no-repeat; mask: url(/img/logo-mark.png) center / contain no-repeat; }
 
-/* buttons — hover copied from the reference theme:
+/* buttons: hover copied from the reference theme:
    1) label slides up while a copy rises from below, 2) light sweep across solid buttons */
 .btn { position: relative; overflow: hidden; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 32px; font-size: 14px; font-weight: 500; border-radius: var(--radius); border: 1px solid transparent; transition: background-color .25s, color .25s, border-color .25s; }
 .btn__content { position: relative; display: block; transition: transform .25s ease-in-out; }
@@ -368,3 +368,32 @@ em { font-style: italic; }
 .page-banner { margin-top: calc(-1 * var(--header-h, 70px)); height: calc(460px + var(--header-h, 70px)); }
 .page-banner > div { padding-top: var(--header-h, 70px); }
 .page-banner::after { background: linear-gradient(rgb(40 25 15 / .5), rgb(40 25 15 / .3) 40%, rgb(40 25 15 / .4)); }
+
+/* ---- polish pass ---- */
+html { scroll-behavior: smooth; }
+::selection { background: var(--olive); color: var(--cream); }
+.display, .h1, .h2, .h3, .h4, .h5 { text-wrap: balance; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
+input:focus-visible { outline: 1px solid var(--text); outline-offset: 0; }
+
+/* hero: one orchestrated, staggered reveal on load */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+.hero__content > * { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+.hero__content > :nth-child(2) { animation-delay: .12s; }
+.hero__content > :nth-child(3) { animation-delay: .24s; }
+.hero__content > :nth-child(4) { animation-delay: .36s; }
+.hero > img { animation: rise 1.4s ease both; }
+
+/* text over photos stays readable on bright skies */
+.overlay > div, .page-banner > div, .tile span { text-shadow: 0 1px 18px rgb(30 18 10 / .35); }
+.overlay > div p { max-width: 520px; justify-self: center; font-size: 15px; }
+.overlay__btn { justify-self: center; margin-top: 8px; text-shadow: none; }
+
+/* card title gets the same grow-underline as links on hover */
+.card > .card__title { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s; justify-self: start; margin: 0 20px; padding: 0; width: fit-content; }
+.card:hover > .card__title { background-size: 100% 1px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

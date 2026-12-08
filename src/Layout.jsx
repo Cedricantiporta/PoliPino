@@ -166,7 +166,7 @@ function Footer() {
         <div className="footer__grid">
           <div>
             <a href="#/" className="logo"><span>{brand}</span></a>
-            <p>{tagline} Apparel and travel goods for Filipinos building new lives abroad — from the Philippines to Poland, and everywhere in between.</p>
+            <p>{tagline} Apparel and travel goods for Filipinos building new lives abroad, from the Philippines to Poland, and everywhere in between.</p>
           </div>
           {footerCols.map((c) => (
             <div key={c.title}><p className="subheading">{c.title}</p><ul>{c.links.map((l) => <li key={l}><a href={to(l)} className="link-grow">{l}</a></li>)}</ul></div>
