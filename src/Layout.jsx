@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { SearchPanel } from './Search.jsx'
 import { NewsletterPopup } from './NewsletterPopup.jsx'
+import { brandPaths } from './brandIcons.js'
 import { announcements, brand, tagline, nav, img, trust, footerCols, fmt } from './data.js'
 
 // Sun rising over waves, after the brand mark. Placeholder: swap for the real SVG logo.
@@ -180,8 +181,18 @@ function Footer() {
           </div>
         </div>
         <div className="footer__bottom">
-          <div><p className="tiny">© 2026 · {brand}</p><div className="payments">{['BLIK', 'Przelewy24', 'Visa', 'MC', 'GCash'].map((p) => <span key={p}>{p}</span>)}</div></div>
-          <div className="socials">{['fb', 'ig', 'tiktok', 'yt'].map((s) => <a key={s} href="#/">{s}</a>)}</div>
+          <div><p className="tiny">© 2026 · {brand}</p><div className="payments">
+            <span title="BLIK" className="pay--dark"><img src="/img/pay/blik.webp" alt="BLIK" /></span>
+            <span title="Przelewy24"><img src="/img/pay/przelewy24.webp" alt="Przelewy24" /></span>
+            <span title="Visa"><svg viewBox="0 0 24 24" fill="#1A1F71" aria-label="Visa"><path d={brandPaths.visa} /></svg></span>
+            <span title="Mastercard"><svg viewBox="0 0 38 24" aria-label="Mastercard"><circle cx="15" cy="12" r="7" fill="#EB001B" /><circle cx="23" cy="12" r="7" fill="#F79E1B" /><path d="M19 6.5a7 7 0 0 1 0 11 7 7 0 0 1 0-11Z" fill="#FF5F00" /></svg></span>
+            <span title="GCash"><img src="/img/pay/gcash.svg" alt="GCash" /></span>
+          </div></div>
+          <div className="socials">
+            {[['facebook', 'Facebook', '#/'], ['instagram', 'Instagram', 'https://www.instagram.com/polipinopinas/'], ['tiktok', 'TikTok', '#/'], ['youtube', 'YouTube', '#/']].map(([k, label, href]) => (
+              <a key={k} href={href} aria-label={label} {...(href.startsWith('http') ? { target: '_blank', rel: 'noreferrer' } : {})}><svg viewBox="0 0 24 24" fill="currentColor"><path d={brandPaths[k]} /></svg></a>
+            ))}
+          </div>
         </div>
       </footer>
     </>
