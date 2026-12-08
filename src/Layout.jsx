@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { SearchPanel } from './Search.jsx'
+import { NewsletterPopup } from './NewsletterPopup.jsx'
 import { announcements, brand, tagline, nav, img, trust, footerCols, fmt } from './data.js'
 
 // Sun rising over waves, after the brand mark. Placeholder: swap for the real SVG logo.
@@ -194,6 +195,7 @@ export function Layout({ children, cart, setCart, cartOpen, setCartOpen }) {
       <Header count={cart.reduce((s, i) => s + i.qty, 0)} openCart={() => setCartOpen(true)} />
       <main>{children}</main>
       <Footer />
+      <NewsletterPopup />
       <CartDrawer cart={cart} setCart={setCart} open={cartOpen} close={() => setCartOpen(false)} />
     </>
   )
